@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chuck Norris con Vue</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" class="contenedor">
+        <h1>Datos de Chuck Norris</h1>
+        <ul>
+            <li v-for="(item, index) in chuck" :key="index">
+                {{ item.value }}
+            </li>
+        </ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
